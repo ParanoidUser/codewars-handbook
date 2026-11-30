@@ -3,7 +3,7 @@ commons-lang3 = "3.22.0"
 lombok = "1.18.48"
 mockito = "5.24.0"
 junit = "6.1.3"
-awaitility = "4.3.0"
+awaitility = "4.4.0"
 sonarqube = "7.6.0.18749"
 
 [libraries]
