@@ -33,7 +33,7 @@ jobs:
         id: job
         run: |
           # set default as inputs resolve only at manual executions
-          JOB_COUNT=${{ github.event.inputs.job_count || 40 }}
+          JOB_COUNT=${{ github.event.inputs.job_count || vars.DEFAULT_JOB_COUNT }}
           echo "count=$JOB_COUNT" >> $GITHUB_OUTPUT
           echo "sid=[`seq -s , 1 $JOB_COUNT`]" >> $GITHUB_OUTPUT
 
