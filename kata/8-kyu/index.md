@@ -17,6 +17,7 @@
 - [Basic Mathematical Operations](basic-mathematical-operations "57356c55867b9b7a60000bd7")
 - [Basic subclasses - Adam and Eve](basic-subclasses-adam-and-eve "547274e24481cfc469000416")
 - [Basic variable assignment](basic-variable-assignment "50ee6b0bdeab583673000025")
+- [Battery Bars](battery-bars "6ad649de715eb5f5359a7e62")
 - [Be Concise I - The Ternary Operator](be-concise-i-the-ternary-operator "56f3f6a82010832b02000f38")
 - [Be Concise IV - Index of an element in an array](be-concise-iv-index-of-an-element-in-an-array "5703c093022cd1aae90012c9")
 - [Beginner - Lost Without a Map](beginner-lost-without-a-map "57f781872e3d8ca2a000007e")
