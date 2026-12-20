@@ -33,7 +33,7 @@ jobs:
         id: job
         run: |
           # set default as inputs resolve only at manual executions
-          JOB_COUNT=${{ github.event.inputs.job_count || 40 }}
+          JOB_COUNT=${{ github.event.inputs.job_count || vars.DEFAULT_JOB_COUNT }}
           echo "count=$JOB_COUNT" >> $GITHUB_OUTPUT
           echo "sid=[`seq -s , 1 $JOB_COUNT`]" >> $GITHUB_OUTPUT
 
@@ -57,8 +57,6 @@ jobs:
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v4
-        with:
-          cache-provider: basic
 
       - name: Test project
         run: |
@@ -116,7 +114,6 @@ jobs:
         uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v4
         with:
           add-job-summary-as-pr-comment: always
-          cache-provider: basic
 
       - name: Analyze code quality
         env:
